@@ -1,1 +1,4 @@
-# Bangboo-Craft-Guide
+# Bangboo-Craft-Guide(基础介绍)
+“Bangboo”邦布——是一种高40厘米的软外层的小机器人，原型出自游戏《绝区零》中。
+# 公告
+请等待后续更新！
